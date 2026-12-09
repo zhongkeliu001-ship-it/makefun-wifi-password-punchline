@@ -2,6 +2,8 @@
 
 The joke: a password picked to be unguessable turns out to be unguessable
 even to the person who picked it. Setup in the first clause, snap in the last.
+The anniversary does the work: it is the one date the owner is likeliest to
+forget, now guarding the thing the household uses every day.
 """
 
 import os
